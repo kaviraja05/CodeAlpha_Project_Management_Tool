@@ -11,8 +11,10 @@
 [![Supabase](https://img.shields.io/badge/Supabase-green?style=for-the-badge&logo=supabase)](https://supabase.com/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
 
-[🌐 Live Demo](https://your-app-name.vercel.app) • [📖 Documentation](#documentation) • [🐳 Docker](#docker-deployment)
+## Demo Video
 
+[Watch Demo Video]([https://drive.google.com/file/d/1Uj6o6ezTOCriaOdjQDfOArP80kGEyvl5/view?usp=drive_link
+])
 </div>
 
 ## 📋 Table of Contents
